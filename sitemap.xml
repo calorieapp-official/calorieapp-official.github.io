@@ -330,4 +330,67 @@
     <xhtml:link rel="alternate" hreflang="ro" href="https://calorieapp-official.github.io/ro/support/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/support/"/>
   </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/uk/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/uk/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/data-privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/data-privacy/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/ru/data-privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/data-privacy/"/>
+  </url>
+  <url>
+    <loc>https://calorieapp-official.github.io/uk/data-privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calorieapp-official.github.io/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calorieapp-official.github.io/ru/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://calorieapp-official.github.io/uk/data-privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calorieapp-official.github.io/data-privacy/"/>
+  </url>
 </urlset>
